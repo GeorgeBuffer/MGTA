@@ -1,0 +1,26 @@
+data:
+  dataset: MovieLens-1M
+  load_dir: ../data/MovieLens-1M
+
+model:
+  plm_path: ../llm/bert-base-uncased
+  gnn_path: ../ckpt/gnn/MovieLens-1M/gnn-rq-4-64-2.pt
+
+  max_len: 64
+  dropout: 0.2
+  hidden_dim: 128
+  epochs: 30
+  weight_decay: 0.01  # 1e-2
+  batch_size: 768
+  eval_batch_size: 65536
+  out_model: ../ckpt/plm/MovieLens-1M/plm-gnn-4-64-2.pt
+
+  cuda: True
+  extend_vocab: True
+
+log_path: ../log/MovieLens-1M/plm-gnn-4-64-2.log
+seed: 2026
+
+
+
+

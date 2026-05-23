@@ -1,0 +1,21 @@
+data:
+  dataset: MovieLens-1M
+  load_dir: ../data/MovieLens-1M
+
+model:
+  in_dim: 64
+  hidden_dim: 64
+  out_dim: 64
+  heads: 1
+  n_layers: 4
+  epochs: 50
+  lr: 0.001  # 1e-3
+  weight_decay: 0.0001  # 1e-4
+  dropout: 0.2
+  batch_size: 2048
+  out_model: ../ckpt/gnn/MovieLens-1M/gnn-rq-4-64-2.pt
+  cuda: True
+
+log_path: ../log/MovieLens-1M/gnn-rq-4.log
+seed: 2026
+
